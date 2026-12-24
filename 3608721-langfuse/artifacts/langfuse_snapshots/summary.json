@@ -1,0 +1,191 @@
+{
+  "source": "Langfuse public API",
+  "trace_count": 511,
+  "expected_trace_count": 111,
+  "confirmed_trace_count": 111,
+  "confirmed_trace_ids": [
+    "02e66b20e3d68c483c3f4f0a49121c6f",
+    "074164e362a05b3850181f995f90974c",
+    "097869891c10795b4205c220b1af9ded",
+    "0aac7198e78c0c0d7cfbc98211d6c00f",
+    "0b5dbd13acf17499e284f83ec8d2782d",
+    "12301a30faf395a3888da0b233b2c159",
+    "1276229aca29364d979e02e43a86d93c",
+    "12a46ab44a47167f5f6c9864ffe01b7a",
+    "12d4b0e4df21882b0222f16e2d1ed606",
+    "137491adcc5a756f28d6e1eab13d9d7d",
+    "1659cd5c288b42a2d575bd3203db082e",
+    "17651567fc5bc1d93d12fe0cecc1eec8",
+    "17f1a25a0865266eb1b5d036ed001dfd",
+    "19208a31e045cff4ef091e81f831c586",
+    "19df3536420d834fe0747c3979102baa",
+    "1a0195ed799fc110d305c17d22e817b2",
+    "1c44529cdce531a8af1fe3359729c902",
+    "21cf224c8f6f6d2e8b6d7908e3acb60e",
+    "23dcabfc8feca6c46651d68753b557cd",
+    "24d0be96b97836404a6eec2a5abdd3d7",
+    "25293bc8b45d22cd7688c005a87835b3",
+    "25507de35c0b1704546fc20d911049e2",
+    "277ecf5a05ed16546a8da358ac25ffff",
+    "2a8bf877f5bf18012b891eea9944f18f",
+    "30a3573a0acd328ecdfb68978d5a944d",
+    "31157463af0a599272e945a3ae6b54a6",
+    "322d1a887ab5cff693b43bb217f7a187",
+    "39be22cf1cf26c73b0f8d0d8033a4bcb",
+    "4163e6c98f2828f6a3b75d27e6c9434f",
+    "4177b8d8b926421ac1ada3a998dc04c7",
+    "427945b1a0dcbe9ef4f5ea80c19dbc74",
+    "44d91a290015675c35b0ff4a960441ed",
+    "45548b92d72f81378847ab1ab31cdf9e",
+    "4615a5815fe42deb4dc4c86e0e855fd3",
+    "4690a3997978e12ec6f731561aab9df4",
+    "47739582e0b0ac9fd484b49b001aa083",
+    "4b31defd4817d5b406a5b7d6992e8b12",
+    "4bc710f9c1d6647bb296742ee28c65a4",
+    "4d211baa7de592e6fd886022abcd2f47",
+    "4d9392da41c94f2503b1cf9de65c6488",
+    "509713c2d59eec4a34cf3c72d10431e0",
+    "52218697a535d4adbfee62226771e1da",
+    "52c4f06bc2851a1fe2006ee2d7341e0b",
+    "5c472ed8891ceb7ada68248290402953",
+    "5fb45f4dce5ca991704edd07e3fa9442",
+    "60b344f21525e133af06aa53f1b76256",
+    "61d3fdde9a42a55cea6930adb4a9f8bc",
+    "64581472bd9d0b4ab9bde1b3cccbdcf5",
+    "6770aa85051010d0162ddc970e51706e",
+    "699edfcb4616f90f9a7e81d0a7187237",
+    "6a226650c0cec99e76059233ed4f9035",
+    "6beefb2998781d825a334d80040f20e9",
+    "6e59be3040790d0f46f0b351f8366dab",
+    "6eb052783d3e8fc5bc13d853deba130e",
+    "6ee0932817330eaeca6e039b84ce3944",
+    "705bc47c671658972b8ffe7ffa1b42c0",
+    "726098e43e651f5b6ee32a35245468bf",
+    "72b49c5d13b6f2250e08c41425201916",
+    "731a143584588b43bd2aa841ea2a4870",
+    "757e4bedb297e19a4d47c3418b20931b",
+    "78ce1e99a18083c148f83f10cc132a20",
+    "7a087b5915f477b6bc7eedd0effdc43c",
+    "7b9542a7c9518fcc4589a5fd54e5b996",
+    "7cfbb91154852275df6e1338e3e20934",
+    "7d7a3fce8e5cc224ccd5a72972702bbc",
+    "829b3ffea19cdad5ac3787d9f0587032",
+    "84ab5c6a0acd5b76ef7f7a393530d33d",
+    "874c6d2364e2bd96fd253b1fa40b292b",
+    "8971e518b76046b36d7600138e30fb81",
+    "8a25baee02d3341ec0de9da64d1648ab",
+    "8c2b76aeb178d90ea9a9a7a69fddb0a9",
+    "8d4e9ec6af4c82b2876eaffb768d2305",
+    "9172316235efd99a79e73852bca8fea8",
+    "92e6b5924810a0b31b80b266c22100e8",
+    "9a3661dbb8627c9688a35e0a79113f1e",
+    "9a7fb87c21ad13183e9867c7cc889e2d",
+    "9d7d43e7767f24c558a69d5f6273ddb5",
+    "9e1b9c8bc3d3c5f24a21d93ff1e460e6",
+    "a2c5264f6b5a6cfa66b6928650934b8e",
+    "a3145c5d4cfc2b5df5040bc93b14b18a",
+    "a4ba094b3db626aae3987a4975253502",
+    "a6c44d5f32c198f75252ed5d5c9d2ca7",
+    "a724b3755ea5baf6a1289cb7540ceece",
+    "a77e5991f2559fbbf27e2f6f828955b3",
+    "a970d2b984495a979194933b608a8404",
+    "a9818688cf5d1a448ff11ea77e4e4a5d",
+    "abf6cf42c1b16973cf9073c526baa6ee",
+    "ba5677272cf76bef59a6d4065e3ed3cc",
+    "bc7d62fc14c6dd4bee016756aa7b679e",
+    "c09fd13eac4df1509b37635fb3d4d6ab",
+    "c1f1ba9da1bd04021247688e3b55c87f",
+    "c5f9d6a9d0f4d15b235b6c0fe2613197",
+    "c8959a0fad8dbeba3208487033c6f090",
+    "ca68cfd36991331ce6e875150a3674ba",
+    "cc6da1b44549e502fefe74e28a628063",
+    "cdb93813718db6fbab235a57ba67ccf7",
+    "cf57e67acc40fb6043d4e6248cf9809f",
+    "d169bfab17f457ab7ec9f60bab07184c",
+    "d3959ed8cbecead4f11d3c851ff643a0",
+    "dba199ae81fc810f0596687743a2f002",
+    "dcc5a0143b1df344ac4ad63da0fa9345",
+    "e60b6aaaeaa3500f8d062290ae7bbaf1",
+    "e6d4cf1444ba1d956afd5604edf7a5d1",
+    "eb1f8b83f57a588064d95e843a8e20ae",
+    "ed8aa5556f1848db9051e011a82dd92d",
+    "efdc9beffe4e9990c0740ce8ff321011",
+    "f03f5003375748a6e2fcd0242afcc0c7",
+    "f34710830985507aed6be9b9e6871285",
+    "f4859b3dfa47d8910a6cae10ae6d4587",
+    "fe75d6240cbe37e82fab424b9d5b2911",
+    "fe87efcb376e9cd99d7d26aa0ff51898"
+  ],
+  "missing_trace_ids": [],
+  "prompt_count": 5,
+  "dataset_count": 2,
+  "expected_prompt_versions": [
+    [
+      "lesson-3608721-v2/ab-a",
+      4
+    ],
+    [
+      "lesson-3608721-v2/ab-b",
+      3
+    ],
+    [
+      "lesson-3608721-v2/support",
+      7
+    ],
+    [
+      "lesson-3608721-v2/support",
+      8
+    ],
+    [
+      "lesson-3608721-v2/support-chat",
+      4
+    ],
+    [
+      "saas-support-triage-v2",
+      2
+    ]
+  ],
+  "confirmed_prompt_versions": [
+    [
+      "lesson-3608721-v2/ab-a",
+      4
+    ],
+    [
+      "lesson-3608721-v2/ab-b",
+      3
+    ],
+    [
+      "lesson-3608721-v2/support",
+      7
+    ],
+    [
+      "lesson-3608721-v2/support",
+      8
+    ],
+    [
+      "lesson-3608721-v2/support-chat",
+      4
+    ],
+    [
+      "saas-support-triage-v2",
+      2
+    ]
+  ],
+  "dataset_run_count": 4,
+  "expected_dataset_run_ids": [
+    "0e35e323-efad-4593-b94c-99c3f9e91f20",
+    "40580ed2-1a25-4373-a4ed-169b49878ccf"
+  ],
+  "confirmed_dataset_run_ids": [
+    "0e35e323-efad-4593-b94c-99c3f9e91f20",
+    "40580ed2-1a25-4373-a4ed-169b49878ccf"
+  ],
+  "confirmed_dataset_run_items": {
+    "40580ed2-1a25-4373-a4ed-169b49878ccf": 8,
+    "0e35e323-efad-4593-b94c-99c3f9e91f20": 8
+  },
+  "score_count": 513,
+  "experiment_score_count": 86,
+  "confirmed_experiment_score_count": 86,
+  "expected_experiment_score_count": 86
+}

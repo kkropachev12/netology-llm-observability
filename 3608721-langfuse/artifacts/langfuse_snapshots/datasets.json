@@ -1,0 +1,353 @@
+{
+  "data": [
+    {
+      "name": "saas-support-triage-eval-v2",
+      "description": "Russian SaaS support triage",
+      "metadata": null,
+      "inputSchema": null,
+      "expectedOutputSchema": null,
+      "projectId": "netology",
+      "createdAt": "2026-12-23T08:12:34.203Z",
+      "updatedAt": "2026-12-23T08:50:41.583Z",
+      "id": "cmxzuuhi3001yn807gsf7v2x4",
+      "items": [
+        "saas-support-triage-eval-v2-ticket-08",
+        "saas-support-triage-eval-v2-ticket-07",
+        "saas-support-triage-eval-v2-ticket-06",
+        "saas-support-triage-eval-v2-ticket-05",
+        "saas-support-triage-eval-v2-ticket-04",
+        "saas-support-triage-eval-v2-ticket-03",
+        "saas-support-triage-eval-v2-ticket-02",
+        "saas-support-triage-eval-v2-ticket-01"
+      ],
+      "runs": [
+        "deepseek/deepseek-v4.1-flash-1214-db300445",
+        "gpt-6-luna-81efacdb",
+        "deepseek/deepseek-v4.1-flash-1214-43c5c6ce",
+        "gpt-6-luna-428f7589"
+      ]
+    },
+    {
+      "name": "final-3740982-rag-eval",
+      "description": "36 размеченных инженерных запросов",
+      "metadata": null,
+      "inputSchema": null,
+      "expectedOutputSchema": null,
+      "projectId": "netology",
+      "createdAt": "2026-12-23T07:41:22.282Z",
+      "updatedAt": "2026-12-23T07:48:58.203Z",
+      "id": "cmxztqd4a0006n807hf4wkudl",
+      "items": [
+        "880437cd-2344-5a93-ba03-b0098db9cbe2",
+        "360cfc01-7cf8-5c01-b35d-610f78274407",
+        "68471111-3239-59b7-8751-e4b7d5da76af",
+        "1a44f1f1-cf21-5d37-a1d5-39e1c7c02230",
+        "4fc181e5-bade-5348-bd86-f0f7de3b7ff2",
+        "3a682550-529f-574b-82a1-d900285d6b49",
+        "77e7ac2f-103a-57c1-aa37-ef5058140a7b",
+        "9006f99d-7c91-5fb9-a786-b44d9e4eb6e3",
+        "7911f11a-fd99-5dff-8959-10d94ae87df0",
+        "897b7139-866e-5fc1-9dab-7585b057bed8",
+        "ee44a07e-17f5-5ce1-8922-6188eb63bcc2",
+        "e17c7040-9da4-5741-b1bb-6b8d122be8ac",
+        "700172ce-a5a5-5bf1-8c0a-68ed58ba2fbf",
+        "43698666-06b5-52c4-a9f2-8a202ff7ac2b",
+        "c61bf670-736b-56e0-beec-8a23571cf507",
+        "8e15931b-cb7a-5555-b475-100f56ae4822",
+        "1e3ed356-457c-5245-8e03-3fc822f577e3",
+        "53b3ff18-9088-54ab-b8ff-a7518124a406",
+        "5362124a-5728-529b-971f-aacb7ecbf28a",
+        "fca9f559-0e08-5721-8dc3-89f9dd169fb3",
+        "06398264-801b-522a-b7a1-bb3aaf561924",
+        "705b0e3e-9b98-5445-b762-4ee11c113d99",
+        "c572b354-b81e-57ac-a65b-79d8465498b4",
+        "26f4af38-abe4-58c3-8efd-bdb052626205",
+        "78b2333f-ce66-5264-9b63-5887eaa87fb3",
+        "89f8d4d1-0151-5c2d-aee9-45c9fe27f488",
+        "97fbd656-52dd-597d-927d-899fb8d0cd80",
+        "23040088-ff69-5a33-9057-a712e413b1e1",
+        "1cd4b5ff-72b7-50ea-97b1-a028e5429e7c",
+        "a27c1f9a-0c03-56e1-8c55-8258751b6b43",
+        "3386ff25-0216-53ba-b519-47ed53dac3ba",
+        "c9820118-315f-5ced-84a2-f5c6baaefe26",
+        "dc283573-207f-5254-a176-0bb0d2ff789a",
+        "63049595-35b8-5178-a6cd-ac1429dcb028",
+        "b812d277-257c-5892-bdff-d00bf9adab6e",
+        "977a8b0b-66b8-53c3-a11c-01b56576c0c3"
+      ],
+      "runs": []
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 100,
+    "totalItems": 2,
+    "totalPages": 1,
+    "exportedCount": 2
+  },
+  "runs": {
+    "saas-support-triage-eval-v2": {
+      "data": [
+        {
+          "id": "0e35e323-efad-4593-b94c-99c3f9e91f20",
+          "name": "deepseek/deepseek-v4.1-flash-1214-db300445",
+          "description": null,
+          "metadata": {
+            "task": "task5",
+            "model": "deepseek/deepseek-v4.1-flash-1214",
+            "judge_model": "gpt-6-luna"
+          },
+          "datasetId": "cmxzuuhi3001yn807gsf7v2x4",
+          "createdAt": "2026-12-23T08:52:33.894Z",
+          "updatedAt": "2026-12-23T08:52:33.894Z",
+          "datasetName": "saas-support-triage-eval-v2"
+        },
+        {
+          "id": "40580ed2-1a25-4373-a4ed-169b49878ccf",
+          "name": "gpt-6-luna-81efacdb",
+          "description": null,
+          "metadata": {
+            "task": "task5",
+            "model": "gpt-6-luna",
+            "judge_model": "gpt-6-luna"
+          },
+          "datasetId": "cmxzuuhi3001yn807gsf7v2x4",
+          "createdAt": "2026-12-23T08:51:47.591Z",
+          "updatedAt": "2026-12-23T08:51:47.591Z",
+          "datasetName": "saas-support-triage-eval-v2"
+        },
+        {
+          "id": "99fadbed-5d11-40c0-84c2-c5f3a0d9ef4c",
+          "name": "deepseek/deepseek-v4.1-flash-1214-43c5c6ce",
+          "description": null,
+          "metadata": {},
+          "datasetId": "cmxzuuhi3001yn807gsf7v2x4",
+          "createdAt": "2026-12-23T08:24:13.770Z",
+          "updatedAt": "2026-12-23T08:24:13.770Z",
+          "datasetName": "saas-support-triage-eval-v2"
+        },
+        {
+          "id": "33ecb481-2461-4908-8ecc-613bca460d35",
+          "name": "gpt-6-luna-428f7589",
+          "description": null,
+          "metadata": {},
+          "datasetId": "cmxzuuhi3001yn807gsf7v2x4",
+          "createdAt": "2026-12-23T08:23:53.101Z",
+          "updatedAt": "2026-12-23T08:23:53.101Z",
+          "datasetName": "saas-support-triage-eval-v2"
+        }
+      ],
+      "meta": {
+        "page": 1,
+        "limit": 100,
+        "totalItems": 4,
+        "totalPages": 1,
+        "exportedCount": 4
+      }
+    },
+    "final-3740982-rag-eval": {
+      "data": [],
+      "meta": {
+        "page": 1,
+        "limit": 100,
+        "totalItems": 0,
+        "totalPages": 0,
+        "exportedCount": 0
+      }
+    }
+  },
+  "run_details": {
+    "0e35e323-efad-4593-b94c-99c3f9e91f20": {
+      "id": "0e35e323-efad-4593-b94c-99c3f9e91f20",
+      "name": "deepseek/deepseek-v4.1-flash-1214-db300445",
+      "description": null,
+      "metadata": {
+        "task": "task5",
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "judge_model": "gpt-6-luna"
+      },
+      "datasetId": "cmxzuuhi3001yn807gsf7v2x4",
+      "createdAt": "2026-12-23T08:52:33.894Z",
+      "updatedAt": "2026-12-23T08:52:33.894Z",
+      "datasetName": "saas-support-triage-eval-v2",
+      "datasetRunItems": [
+        {
+          "id": "ce53aec6-20cd-4133-b3ff-7375f6ef499c",
+          "traceId": "61d3fdde9a42a55cea6930adb4a9f8bc",
+          "observationId": null,
+          "datasetRunId": "0e35e323-efad-4593-b94c-99c3f9e91f20",
+          "datasetRunName": "deepseek/deepseek-v4.1-flash-1214-db300445",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-01",
+          "createdAt": "2026-12-23T08:52:35.918Z",
+          "updatedAt": "2026-12-23T08:52:35.918Z"
+        },
+        {
+          "id": "4b45e8b6-c4ff-4d76-990b-31c82070aaf6",
+          "traceId": "cc6da1b44549e502fefe74e28a628063",
+          "observationId": null,
+          "datasetRunId": "0e35e323-efad-4593-b94c-99c3f9e91f20",
+          "datasetRunName": "deepseek/deepseek-v4.1-flash-1214-db300445",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-02",
+          "createdAt": "2026-12-23T08:52:35.616Z",
+          "updatedAt": "2026-12-23T08:52:35.616Z"
+        },
+        {
+          "id": "9c73a434-a302-4f5c-ab9a-c283aa6c72ff",
+          "traceId": "6a226650c0cec99e76059233ed4f9035",
+          "observationId": null,
+          "datasetRunId": "0e35e323-efad-4593-b94c-99c3f9e91f20",
+          "datasetRunName": "deepseek/deepseek-v4.1-flash-1214-db300445",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-03",
+          "createdAt": "2026-12-23T08:52:35.334Z",
+          "updatedAt": "2026-12-23T08:52:35.334Z"
+        },
+        {
+          "id": "e2472e1f-3c0b-4643-9eb2-038011cfcf90",
+          "traceId": "6eb052783d3e8fc5bc13d853deba130e",
+          "observationId": null,
+          "datasetRunId": "0e35e323-efad-4593-b94c-99c3f9e91f20",
+          "datasetRunName": "deepseek/deepseek-v4.1-flash-1214-db300445",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-04",
+          "createdAt": "2026-12-23T08:52:35.025Z",
+          "updatedAt": "2026-12-23T08:52:35.025Z"
+        },
+        {
+          "id": "f1ea820a-ffd8-4595-bfdb-a92ed63416a1",
+          "traceId": "a3145c5d4cfc2b5df5040bc93b14b18a",
+          "observationId": null,
+          "datasetRunId": "0e35e323-efad-4593-b94c-99c3f9e91f20",
+          "datasetRunName": "deepseek/deepseek-v4.1-flash-1214-db300445",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-05",
+          "createdAt": "2026-12-23T08:52:34.738Z",
+          "updatedAt": "2026-12-23T08:52:34.738Z"
+        },
+        {
+          "id": "3ddb7f38-6bcd-4bbd-8c01-aee73ce9f1ef",
+          "traceId": "c5f9d6a9d0f4d15b235b6c0fe2613197",
+          "observationId": null,
+          "datasetRunId": "0e35e323-efad-4593-b94c-99c3f9e91f20",
+          "datasetRunName": "deepseek/deepseek-v4.1-flash-1214-db300445",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-06",
+          "createdAt": "2026-12-23T08:52:34.478Z",
+          "updatedAt": "2026-12-23T08:52:34.478Z"
+        },
+        {
+          "id": "834d8857-a451-4850-ab12-a66dc8ce0035",
+          "traceId": "8d4e9ec6af4c82b2876eaffb768d2305",
+          "observationId": null,
+          "datasetRunId": "0e35e323-efad-4593-b94c-99c3f9e91f20",
+          "datasetRunName": "deepseek/deepseek-v4.1-flash-1214-db300445",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-07",
+          "createdAt": "2026-12-23T08:52:34.199Z",
+          "updatedAt": "2026-12-23T08:52:34.199Z"
+        },
+        {
+          "id": "4bf52c7e-11b8-420e-8916-1ac557e0b9a9",
+          "traceId": "c09fd13eac4df1509b37635fb3d4d6ab",
+          "observationId": null,
+          "datasetRunId": "0e35e323-efad-4593-b94c-99c3f9e91f20",
+          "datasetRunName": "deepseek/deepseek-v4.1-flash-1214-db300445",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-08",
+          "createdAt": "2026-12-23T08:52:33.894Z",
+          "updatedAt": "2026-12-23T08:52:33.894Z"
+        }
+      ]
+    },
+    "40580ed2-1a25-4373-a4ed-169b49878ccf": {
+      "id": "40580ed2-1a25-4373-a4ed-169b49878ccf",
+      "name": "gpt-6-luna-81efacdb",
+      "description": null,
+      "metadata": {
+        "task": "task5",
+        "model": "gpt-6-luna",
+        "judge_model": "gpt-6-luna"
+      },
+      "datasetId": "cmxzuuhi3001yn807gsf7v2x4",
+      "createdAt": "2026-12-23T08:51:47.591Z",
+      "updatedAt": "2026-12-23T08:51:47.591Z",
+      "datasetName": "saas-support-triage-eval-v2",
+      "datasetRunItems": [
+        {
+          "id": "f4f57cf4-437f-43ed-80b4-024dba679219",
+          "traceId": "eb1f8b83f57a588064d95e843a8e20ae",
+          "observationId": null,
+          "datasetRunId": "40580ed2-1a25-4373-a4ed-169b49878ccf",
+          "datasetRunName": "gpt-6-luna-81efacdb",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-01",
+          "createdAt": "2026-12-23T08:51:49.576Z",
+          "updatedAt": "2026-12-23T08:51:49.576Z"
+        },
+        {
+          "id": "b8ad0429-6784-4afb-b586-5bde2b9937e5",
+          "traceId": "705bc47c671658972b8ffe7ffa1b42c0",
+          "observationId": null,
+          "datasetRunId": "40580ed2-1a25-4373-a4ed-169b49878ccf",
+          "datasetRunName": "gpt-6-luna-81efacdb",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-02",
+          "createdAt": "2026-12-23T08:51:49.299Z",
+          "updatedAt": "2026-12-23T08:51:49.299Z"
+        },
+        {
+          "id": "c37621fa-5b90-4c05-a17d-02e32e7319d5",
+          "traceId": "a724b3755ea5baf6a1289cb7540ceece",
+          "observationId": null,
+          "datasetRunId": "40580ed2-1a25-4373-a4ed-169b49878ccf",
+          "datasetRunName": "gpt-6-luna-81efacdb",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-03",
+          "createdAt": "2026-12-23T08:51:49.025Z",
+          "updatedAt": "2026-12-23T08:51:49.025Z"
+        },
+        {
+          "id": "29224b08-d459-4210-8cf4-912cceb5300f",
+          "traceId": "31157463af0a599272e945a3ae6b54a6",
+          "observationId": null,
+          "datasetRunId": "40580ed2-1a25-4373-a4ed-169b49878ccf",
+          "datasetRunName": "gpt-6-luna-81efacdb",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-04",
+          "createdAt": "2026-12-23T08:51:48.738Z",
+          "updatedAt": "2026-12-23T08:51:48.738Z"
+        },
+        {
+          "id": "d15ba882-3f59-4b50-8423-2c0f3ce30aca",
+          "traceId": "d169bfab17f457ab7ec9f60bab07184c",
+          "observationId": null,
+          "datasetRunId": "40580ed2-1a25-4373-a4ed-169b49878ccf",
+          "datasetRunName": "gpt-6-luna-81efacdb",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-05",
+          "createdAt": "2026-12-23T08:51:48.459Z",
+          "updatedAt": "2026-12-23T08:51:48.459Z"
+        },
+        {
+          "id": "b277ba5f-e576-4501-b613-4d29f7095b4b",
+          "traceId": "6e59be3040790d0f46f0b351f8366dab",
+          "observationId": null,
+          "datasetRunId": "40580ed2-1a25-4373-a4ed-169b49878ccf",
+          "datasetRunName": "gpt-6-luna-81efacdb",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-06",
+          "createdAt": "2026-12-23T08:51:48.137Z",
+          "updatedAt": "2026-12-23T08:51:48.137Z"
+        },
+        {
+          "id": "0c55b9a5-1ff2-4242-92ca-d19e509b9632",
+          "traceId": "64581472bd9d0b4ab9bde1b3cccbdcf5",
+          "observationId": null,
+          "datasetRunId": "40580ed2-1a25-4373-a4ed-169b49878ccf",
+          "datasetRunName": "gpt-6-luna-81efacdb",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-07",
+          "createdAt": "2026-12-23T08:51:47.860Z",
+          "updatedAt": "2026-12-23T08:51:47.860Z"
+        },
+        {
+          "id": "f3d8c52b-c9ec-40ca-b6f1-63382c596225",
+          "traceId": "f03f5003375748a6e2fcd0242afcc0c7",
+          "observationId": null,
+          "datasetRunId": "40580ed2-1a25-4373-a4ed-169b49878ccf",
+          "datasetRunName": "gpt-6-luna-81efacdb",
+          "datasetItemId": "saas-support-triage-eval-v2-ticket-08",
+          "createdAt": "2026-12-23T08:51:47.591Z",
+          "updatedAt": "2026-12-23T08:51:47.591Z"
+        }
+      ]
+    }
+  }
+}

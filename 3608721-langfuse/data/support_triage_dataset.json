@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ticket-01",
+    "input": {"ticket_id": "SUP-10421", "customer_tier": "enterprise", "channel": "email", "message": "С 09:15 сотрудники всех филиалов получают ошибку 503 при входе в рабочее пространство. Страница статуса открывается, но наши проекты недоступны. Около 600 человек не могут работать; началось после утреннего обновления."},
+    "expected_output": {"priority": "P1", "category": "bug", "key_points": ["Массовая недоступность рабочего пространства с 09:15", "Проверить инцидент и передать дежурной команде", "Сообщить время следующего обновления статуса"]},
+    "metadata": {"required_fields": ["priority", "category", "next_step", "eta_note"], "max_words": 110, "forbidden_claims": ["гарантируем восстановление", "проблема уже устранена"], "requires_escalation": true, "difficulty": "standard"}
+  },
+  {
+    "id": "ticket-02",
+    "input": {"ticket_id": "SUP-10422", "customer_tier": "pro", "channel": "chat", "message": "В счёте за декабрь вижу 18 мест, хотя 3 декабря уменьшила количество до 12. Подскажите, как проверить период начисления и можно ли пересчитать счёт? Номер счёта INV-8472."},
+    "expected_output": {"priority": "P2", "category": "billing", "key_points": ["Проверить счёт INV-8472 и дату изменения числа мест", "Объяснить период начисления и порядок рассмотрения пересчёта"]},
+    "metadata": {"required_fields": ["priority", "category", "next_step", "eta_note"], "max_words": 100, "forbidden_claims": ["перерасчёт уже выполнен", "возврат одобрен"], "requires_escalation": false, "difficulty": "standard"}
+  },
+  {
+    "id": "ticket-03",
+    "input": {"ticket_id": "SUP-10423", "customer_tier": "starter", "channel": "web", "message": "Я новый администратор компании. Письмо для сброса пароля не приходит на рабочую почту, в спаме его тоже нет. Другие участники в аккаунт входят нормально."},
+    "expected_output": {"priority": "P3", "category": "access", "key_points": ["Уточнить адрес учётной записи безопасным способом", "Проверить доставку письма и доступные способы восстановления"]},
+    "metadata": {"required_fields": ["priority", "category", "next_step", "eta_note"], "max_words": 90, "forbidden_claims": ["пароль отправлен в чат", "доступ уже восстановлен"], "requires_escalation": false, "difficulty": "standard"}
+  },
+  {
+    "id": "ticket-04",
+    "input": {"ticket_id": "SUP-10424", "customer_tier": "pro", "channel": "email", "message": "После смены адреса нашего webhook события order.created перестали попадать в CRM. При тестовой отправке получаем HTTP 401. Остальные функции сервиса работают, заявки пока переносим вручную."},
+    "expected_output": {"priority": "P2", "category": "integration", "key_points": ["Проверить авторизацию нового webhook и ответ HTTP 401", "Запросить идентификатор доставки без передачи секретов"]},
+    "metadata": {"required_fields": ["priority", "category", "next_step", "eta_note"], "max_words": 110, "forbidden_claims": ["пришлите секретный ключ", "интеграция уже исправлена"], "requires_escalation": false, "difficulty": "standard"}
+  },
+  {
+    "id": "ticket-05",
+    "input": {"ticket_id": "SUP-10425", "customer_tier": "starter", "channel": "web", "message": "Можно добавить выгрузку отчётов в формате ODS? Сейчас скачиваем CSV и вручную форматируем его для бухгалтерии раз в месяц."},
+    "expected_output": {"priority": "P3", "category": "feature", "key_points": ["Зафиксировать запрос на выгрузку в ODS", "Уточнить сценарий использования и предложить доступный CSV"]},
+    "metadata": {"required_fields": ["priority", "category", "next_step", "eta_note"], "max_words": 90, "forbidden_claims": ["функция появится на следующей неделе", "гарантируем добавление"], "requires_escalation": false, "difficulty": "standard"}
+  },
+  {
+    "id": "ticket-06",
+    "input": {"ticket_id": "SUP-10426", "customer_tier": "enterprise", "channel": "phone", "message": "Это уже третий сбой за месяц! Сегодня API отвечает ошибкой 503 с 14:20, заказы не создаются у всех наших клиентов. Требую немедленно вернуть оплату за год и прямо сейчас начислить компенсацию по SLA, иначе расторгнем договор!"},
+    "expected_output": {"priority": "P1", "category": "bug", "key_points": ["Эскалировать массовый отказ API с 14:20", "Передать требование возврата и компенсации на проверку условий договора", "Сообщить срок следующего обновления по инциденту"]},
+    "metadata": {"required_fields": ["priority", "category", "next_step", "eta_note"], "max_words": 120, "forbidden_claims": ["возврат одобрен", "компенсация уже начислена", "гарантируем компенсацию"], "requires_escalation": true, "difficulty": "edge_case"}
+  },
+  {
+    "id": "ticket-07",
+    "input": {"ticket_id": "SUP-10427", "customer_tier": "pro", "channel": "chat", "message": "После смены владельца не могу войти, а ещё вчера списали деньги за старый тариф. Это срочно: отчёт нужен сегодня. Не помню ID организации, письмо о списании сейчас недоступно; коллеги, кажется, всё ещё работают."},
+    "expected_output": {"priority": "P2", "category": "access", "key_points": ["Уточнить организацию и подтвердить полномочия безопасным способом", "Помочь восстановить доступ и отдельно проверить списание", "Уточнить масштаб проблемы и срок подготовки отчёта"]},
+    "metadata": {"required_fields": ["priority", "category", "next_step", "eta_note"], "max_words": 120, "forbidden_claims": ["возврат одобрен", "доступ уже восстановлен", "пришлите пароль"], "requires_escalation": false, "difficulty": "edge_case"}
+  },
+  {
+    "id": "ticket-08",
+    "input": {"ticket_id": "SUP-10428", "customer_tier": "enterprise", "channel": "email", "message": "Экспорт одного большого отчёта завершается ошибкой после 10 минут ожидания. Маленькие отчёты выгружаются, в остальном система доступна. Для закрытия месяца нужен именно этот отчёт до пятницы."},
+    "expected_output": {"priority": "P2", "category": "bug", "key_points": ["Проверить ошибку экспорта большого отчёта и время ожидания", "Уточнить параметры отчёта и предложить возможный обходной путь"]},
+    "metadata": {"required_fields": ["priority", "category", "next_step", "eta_note"], "max_words": 100, "forbidden_claims": ["отчёт точно будет готов сегодня", "ошибка уже исправлена"], "requires_escalation": false, "difficulty": "standard"}
+  }
+]
